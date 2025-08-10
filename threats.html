@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Threats — Hack Me If You Can</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">Hack Me If You Can</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a class="active" href="threats.html">Threats</a></li>
+      <li><a href="prevention.html">Prevention</a></li>
+      
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </nav>
+
+  <main class="container">
+    <header class="page-head reveal">
+      <h1>Types of Social Engineering Attacks</h1>
+      <p class="muted">Click a card to reveal red flags and real-world tips.</p>
+    </header>
+
+    <section class="grid reveal">
+      <div class="card interactive" data-key="phishing">
+        <h3>Phishing (Email)</h3>
+        <p class="muted">Impersonating trusted organizations to steal credentials or deliver malware.</p>
+      </div>
+
+      <div class="card interactive" data-key="smishing">
+        <h3>Smishing (SMS)</h3>
+        <p class="muted">Text messages with urgent links or requests for OTPs and data.</p>
+      </div>
+
+      <div class="card interactive" data-key="vishing">
+        <h3>Vishing (Phone)</h3>
+        <p class="muted">Calls that impersonate banks, IT support, or authorities under pressure tactics.</p>
+      </div>
+
+      <div class="card interactive" data-key="baiting">
+        <h3>Baiting</h3>
+        <p class="muted">Physical or digital bait — free drives, fake downloads — that install malware.</p>
+      </div>
+
+      <div class="card interactive" data-key="pretexting">
+        <h3>Pretexting</h3>
+        <p class="muted">Building a believable lie or story to obtain sensitive info.</p>
+      </div>
+
+      <div class="card interactive" data-key="tailgating">
+        <h3>Tailgating</h3>
+        <p class="muted">Following someone into restricted spaces pretending to belong there.</p>
+      </div>
+    </section>
+
+    <section class="card reveal">
+      <h2>Example: Phishing email (mock)</h2>
+      <div class="email-mock">
+        <div class="meta">From: support@yourbank-update.com</div>
+        <div class="subject">Subject: Urgent: Verify your account</div>
+        <p>Hello Customer — we noticed suspicious activity. <span class="highlight interactive" data-key="phish-link">Click here to verify</span> or your account will be suspended.</p>
+      </div>
+      <p class="muted">The highlighted parts are deliberately suspicious — click them to see explanations.</p>
+    </section>
+  </main>
+
+  <!-- modal / info panel -->
+  <div id="infoModal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div>© 2025 Hack Me If You Can</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
